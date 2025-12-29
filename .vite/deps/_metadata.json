@@ -1,0 +1,52 @@
+{
+  "hash": "7a931b1c",
+  "configHash": "8f6ef48e",
+  "lockfileHash": "0cd93eb0",
+  "browserHash": "c74e3f76",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "532d5e38",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "5792152e",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "dc13d4c4",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "885ac304",
+      "needsInterop": true
+    },
+    "react/compiler-runtime": {
+      "src": "../../react/compiler-runtime.js",
+      "file": "react_compiler-runtime.js",
+      "fileHash": "96218f5e",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "159d5702",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-MUMJA5GV": {
+      "file": "chunk-MUMJA5GV.js"
+    },
+    "chunk-E7O7WYRO": {
+      "file": "chunk-E7O7WYRO.js"
+    }
+  }
+}
